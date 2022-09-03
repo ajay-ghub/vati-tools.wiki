@@ -101,7 +101,7 @@ IMGT Analysis of FASTA files
 ## 4. IG Categorisation
 
 ```
-IMGT Analysis of FASTA files
+Categorise IMGT analysis of sequence files based on IG categories
       --input-dir=<inputDir>
                   Directory with input files (IMGT Analysis Excel files)
       --output-dir=<outputDir>
