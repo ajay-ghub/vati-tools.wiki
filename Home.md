@@ -1,5 +1,9 @@
 # Download Binaries
-You can download last built binary from the [Github Workflow Executions (actions)](https://github.com/ajay-ghub/vati-tools/actions). Click on any of the execution and you will find the corresponding build artifact with name like `vati-tools-executable`.
+## If you are logged in to GitHub
+You can download `any` built binary from the [Github Workflow Executions (actions)](https://github.com/ajay-ghub/vati-tools/actions). Click on any of the execution and you will find the corresponding build artifact with name like `vati-tools-executable`
+
+## If you don't have a GitHub Account
+You can download the `latest` built artifact from following link here - [vati-tools-executable.zip](https://nightly.link/ajay-ghub/vati-tools/workflows/build-vati-tools/main/vati-tools-executable.zip)
 
 # Running Tool
 ```
