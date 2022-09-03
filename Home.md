@@ -40,7 +40,7 @@ pom.xml src
 % cd target
 
 % ls
- **appassembler** # This directory will contain the scripts to run the tools
+appassembler # This directory will contain the scripts to run the tools
 classes
 generated-sources
 maven-archiver
@@ -59,7 +59,7 @@ vati         # For Unix based system, you will need to execute this script
 vati.bat     # For Windows, you will need to execute this script
 
 % ./vati
-**vati>**
+vati>
 
 # Now, you can execute available tools, for example:
 
@@ -80,7 +80,7 @@ File format converter
                              Type to convert to
   -V, --version              Print version information and exit.
   
-**vati>**
+vati>
 ```
 
 # Available Tools
