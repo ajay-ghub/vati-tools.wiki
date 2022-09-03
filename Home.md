@@ -1,4 +1,89 @@
-# Vati Tools
+# How To Run
+
+## Prerequisites
+
+### 1. Apache Maven
+
+This project uses [Apache Maven](https://maven.apache.org/) build tool. You must install it to compile and build the project.
+
+### 2. Java
+
+The source code is written in Java and you will need JDK to compile the code and JRE to execute it.
+Minimum supported Java version is **Java-8**.
+
+There different implementation of JDK available, for example [Oracle](https://www.oracle.com/java/technologies/downloads/), [Amazon](https://aws.amazon.com/corretto/), [OpenJDK](https://openjdk.org/) etc. You can install the one you prefer.
+
+After JDK is installed, make sure java command is available on your terminal. 
+(You may need to set JAVA_HOME environment variable and add it to your PATH environment variable. You can check your OS specific steps for setting up Java online)
+
+## Build 
+
+```
+% cd vati-tools 
+
+% ls
+pom.xml src
+
+# From the source directory (where pom.xml file exists), execute following command:
+% mvn clean package
+...
+...
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.136 s
+[INFO] Finished at: 2022-09-03T13:12:55+05:30
+[INFO] ------------------------------------------------------------------------
+
+# After build is successful, you should get a target directory with build artificats
+% cd target
+
+% ls
+ **appassembler** # This directory will contain the scripts to run the tools
+classes
+generated-sources
+maven-archiver
+maven-status
+vati-tools-1.0-SNAPSHOT.jar
+
+```
+
+## Run Tool
+
+```
+% cd target/appassembler/bin
+
+% ls
+vati         # For Unix based system, you will need to execute this script
+vati.bat     # For Windows, you will need to execute this script
+
+% ./vati
+**vati>**
+
+# Now, you can execute available tools, for example:
+
+vati> FILE_CONVERTER -h
+Usage: vati FILE_CONVERTER [-hV] [--create-single-file] --input-dir=<inputDir>
+                           --input-file-type=<inputFileType>
+                           --output-dir=<outputDir>
+                           --output-file-type=<outputFileType>
+File format converter
+      --create-single-file   Create a single (merged) output file
+  -h, --help                 Show this help message and exit.
+      --input-dir=<inputDir> Directory with input files
+      --input-file-type=<inputFileType>
+                             Type to convert from
+      --output-dir=<outputDir>
+                             Directory where output files should be saved
+      --output-file-type=<outputFileType>
+                             Type to convert to
+  -V, --version              Print version information and exit.
+  
+**vati>**
+```
+
+# Available Tools
 
 ## 1. File Converter
 
